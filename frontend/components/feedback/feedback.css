@@ -9,11 +9,11 @@
     margin-bottom: 1rem;
     background: white;
     border: 1px solid lightgrey;
-    border-radius: .25rem;
+    border-radius: 0.25rem;
 }
 
 .cadence-message .cadence-section > .card-header {
-    padding: .5rem 1rem;
+    padding: 0.5rem 1rem;
     background: #f7f7f7;
     border-bottom: 1px solid lightgrey;
     font-size: 16px;
@@ -33,7 +33,7 @@
 }
 
 .cadence-message .card-body li + li {
-    margin-top: .25rem;
+    margin-top: 0.25rem;
 }
 
 /*
@@ -87,4 +87,31 @@
 
 .cadence-topic ul {
     margin-bottom: 0.75rem;
+}
+
+.cadence-message table.cadence-nums {
+    border-collapse: collapse;
+    margin: 0.3rem 0 0.9rem;
+    max-width: 34rem;
+    width: 100%;
+}
+.cadence-message table.cadence-nums td {
+    padding: 0.2rem 0.6rem 0.2rem 0;
+    border-bottom: 1px dashed #e3e6ea;
+    vertical-align: top;
+}
+.cadence-message table.cadence-nums td:last-child {
+    text-align: right;
+    white-space: nowrap;
+    font-weight: 600;
+}
+.cadence-message table.cadence-nums tr:last-child td {
+    border-bottom: 0;
+}
+.cadence-message table.cadence-nums tr.cadence-sub td:first-child {
+    padding-left: 1.2rem;
+    color: #6c757d;
+}
+.cadence-message table.cadence-nums tr.cadence-sub td:last-child {
+    font-weight: 500;
 }
